@@ -8,7 +8,7 @@ FILES
 CUSTOMIZE
 Open script.js and edit the wedding object near the top:
 - bride, groom
-- dateTime (YYYY-MM-DDTHH:MM:SS, 24-hour time)
+- dateTime (2027-01-17:MM:SS, 24-hour time)
 - dateDisplay, time, venue
 - mapUrl
 - rsvpEmail
