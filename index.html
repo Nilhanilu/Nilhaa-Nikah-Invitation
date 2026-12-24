@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f1d32">
+  <title>Nikah Invitation | Save the Date</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main>
+    <section class="welcome-screen" id="welcomeScreen">
+      <div class="welcome-flower flower-left">✿</div>
+      <div class="welcome-flower flower-right">❀</div>
+      <p class="eyebrow">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <div class="ornament">✧ ❦ ✧</div>
+      <p class="small-caps">YOU ARE CORDIALLY INVITED TO</p>
+      <h1>A Celebration<br><em>of Love</em></h1>
+      <p class="welcome-copy">Together with our families, we invite you to share in the joy of our Nikah.</p>
+      <button class="primary-button" id="openInvitation">Open Invitation <span>↗</span></button>
+      <p class="tap-note">Tap to open your invitation</p>
+    </section>
+
+    <section class="invitation hidden" id="invitation">
+      <header class="top-line">
+        <span>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
+        <span class="tiny-flower">✿</span>
+        <span>WITH LOVE & BLESSINGS</span>
+      </header>
+
+      <section class="hero">
+        <div class="hero-flower hero-flower-a">❀</div>
+        <div class="hero-flower hero-flower-b">✿</div>
+        <p class="eyebrow">THE BEGINNING OF FOREVER</p>
+        <h2>Our Nikah</h2>
+        <p class="hero-subtitle">A beautiful new chapter begins...</p>
+        <div class="couple-art" aria-label="Decorative floral illustration">
+          <div class="arch"></div>
+          <div class="couple-symbol">
+            <span class="person person-one">♡</span>
+            <span class="person person-two">♡</span>
+          </div>
+          <span class="art-leaf leaf-one">❧</span>
+          <span class="art-leaf leaf-two">❧</span>
+          <span class="art-flower">✿</span>
+        </div>
+        <div class="names">
+          <span class="name-label">THE BRIDE</span>
+          <h3 id="brideName">Bride's Name</h3>
+          <span class="ampersand">&</span>
+          <span class="name-label">THE GROOM</span>
+          <h3 id="groomName">Groom's Name</h3>
+        </div>
+        <p class="invitation-line">With the blessings of our families, we joyfully invite you<br class="desktop-only"> to celebrate our wedding ceremony.</p>
+      </section>
+
+      <section class="scratch-section">
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <h2>Scratch to Reveal</h2>
+        <p class="muted">Gently scratch the card below to reveal our special day.</p>
+        <div class="scratch-wrap">
+          <div class="scratch-message">
+            <span class="mini-label">PLEASE JOIN US</span>
+            <strong id="scratchDate">Wedding Date</strong>
+            <span id="scratchVenue">Wedding Venue</span>
+            <span class="scratch-heart">♥</span>
+          </div>
+          <canvas id="scratchCanvas" aria-label="Scratch this card to reveal the wedding details"></canvas>
+        </div>
+        <p class="scratch-hint">Use your finger or mouse to scratch ✨</p>
+      </section>
+
+      <section class="details-section">
+        <p class="eyebrow">SAVE THE DATE</p>
+        <h2>A Day to Remember</h2>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <span class="detail-icon">♡</span>
+            <span class="detail-title">DATE</span>
+            <strong id="dateText">Saturday, 20 June 2027</strong>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon">◷</span>
+            <span class="detail-title">TIME</span>
+            <strong id="timeText">11:00 AM</strong>
+          </article>
+          <article class="detail-card venue-card">
+            <span class="detail-icon">⌖</span>
+            <span class="detail-title">VENUE</span>
+            <strong id="venueText">The Wedding Venue, Kerala</strong>
+            <a id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener">View location ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="countdown-section">
+        <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
+        <h2>Until We Say “Qubool Hai”</h2>
+        <div class="countdown" aria-live="polite">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </section>
+
+      <section class="rsvp-section">
+        <p class="eyebrow">KINDLY RESPOND</p>
+        <h2>Will You Join Us?</h2>
+        <p class="muted">Your presence and duas will make our day even more special.</p>
+        <form id="rsvpForm">
+          <label for="guestName">Your name</label>
+          <input id="guestName" name="guestName" type="text" placeholder="Enter your name" required>
+          <label for="attendance">Will you attend?</label>
+          <select id="attendance" name="attendance" required>
+            <option value="">Please select</option>
+            <option value="Joyfully accepts">Joyfully accepts</option>
+            <option value="Regretfully declines">Regretfully declines</option>
+          </select>
+          <label for="guestCount">Number of guests</label>
+          <select id="guestCount" name="guestCount">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+          <button class="primary-button submit-button" type="submit">Send RSVP <span>♡</span></button>
+        </form>
+        <p class="rsvp-note">The RSVP button will open your email app with the response ready to send.</p>
+      </section>
+
+      <footer>
+        <div class="ornament">✧ ❦ ✧</div>
+        <p>With love, gratitude & duas</p>
+        <h2 id="footerNames">Bride & Groom</h2>
+        <p class="footer-small">WE CAN'T WAIT TO CELEBRATE WITH YOU</p>
+      </footer>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/music.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
